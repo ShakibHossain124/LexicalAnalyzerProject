@@ -282,13 +282,10 @@ void writeErrorTable(const char* fname) {
 }
 
 // Main driver
-int main(int argc, char** argv) {
-    const char* fname = "program.txt";
-    if(argc >= 2) fname = argv[1];
-
-    FILE* fp = fopen(fname, "r");
+int main() {
+    FILE* fp = fopen("program.txt", "r");
     if(!fp) {
-        printf("Could not open %s\n", fname);
+        printf("Could not open program.txt\n");
         return 1;
     }
 
@@ -301,6 +298,6 @@ int main(int argc, char** argv) {
     writeTokens("tokens.txt");
     writeSymbolTable("symbol_table.txt");
     writeErrorTable("error_table.txt");
-
     return 0;
 }
+
