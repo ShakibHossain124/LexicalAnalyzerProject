@@ -1,0 +1,7 @@
+--- Symbol Table ---
+Name                 Type
+var_x                int
+var_y                int
+var_1                int
+var_name             string
+var_word             string

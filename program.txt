@@ -1,0 +1,6 @@
+// This is a comment
+num var_x, var_y, var_1;
+
+word var_name, var_word;
+num var_x;   // redeclaration error
+num wrongName; // invalid name (doesn't start with var_)

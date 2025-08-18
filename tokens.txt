@@ -1,0 +1,20 @@
+--- Token List ---
+Line       Type            Lexeme
+2          KEYWORD         num
+2          IDENTIFIER      var_x
+2          SEPARATOR       ,
+2          IDENTIFIER      var_y
+2          SEPARATOR       ,
+2          IDENTIFIER      var_1
+2          SEPARATOR       ;
+4          KEYWORD         word
+4          IDENTIFIER      var_name
+4          SEPARATOR       ,
+4          IDENTIFIER      var_word
+4          SEPARATOR       ;
+5          KEYWORD         num
+5          IDENTIFIER      var_x
+5          SEPARATOR       ;
+6          KEYWORD         num
+6          IDENTIFIER      wrongName
+6          SEPARATOR       ;
